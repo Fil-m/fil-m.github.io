@@ -1,6 +1,23 @@
 {
  "live": [
   {
+   "name": "episode-guides",
+   "url": "https://fil-m.github.io/episode-guides/",
+   "status": 200,
+   "title": "Episode Guides — TikTok pack",
+   "meta": "",
+   "repo_desc": "Episode guides pack for TikTok: cards + captions",
+   "updated": "2026-11-28",
+   "pages": [
+    {
+     "path": "index.html",
+     "short": "index.html",
+     "url": "https://fil-m.github.io/episode-guides/",
+     "date": "2026-11-28"
+    }
+   ]
+  },
+  {
    "name": "pixel-flow",
    "url": "https://fil-m.github.io/pixel-flow/",
    "status": 200,
