@@ -1,6 +1,23 @@
 {
  "live": [
   {
+   "name": "safety-guides",
+   "url": "https://fil-m.github.io/safety-guides/",
+   "status": 200,
+   "title": "90 Critical-Minutes Posts — TikTok pack",
+   "meta": "",
+   "repo_desc": "90 critical-minutes first-aid posts for TikTok (EN)",
+   "updated": "2026-11-30",
+   "pages": [
+    {
+     "path": "index.html",
+     "short": "index.html",
+     "url": "https://fil-m.github.io/safety-guides/",
+     "date": "2026-11-30"
+    }
+   ]
+  },
+  {
    "name": "episode-guides",
    "url": "https://fil-m.github.io/episode-guides/",
    "status": 200,
