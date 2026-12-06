@@ -1,6 +1,23 @@
 {
  "live": [
   {
+   "name": "praefix-trainer",
+   "url": "https://fil-m.github.io/praefix-trainer/",
+   "status": 200,
+   "title": "Präfix Trainer · v4",
+   "meta": "",
+   "repo_desc": "Präfix Trainer — офлайн-тренажер німецьких префіксальних дієслів",
+   "updated": "2026-12-06",
+   "pages": [
+    {
+     "path": "index.html",
+     "short": "index.html",
+     "url": "https://fil-m.github.io/praefix-trainer/",
+     "date": "2026-12-06"
+    }
+   ]
+  },
+  {
    "name": "safety-guides",
    "url": "https://fil-m.github.io/safety-guides/",
    "status": 200,
