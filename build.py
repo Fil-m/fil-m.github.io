@@ -157,31 +157,54 @@ def repo_pages(repo):
     return out
 
 
+def _meta(raw):
+    clean = lambda s: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", s)).strip() if s else ""
+    title = re.search(r"<title[^>]*>(.*?)</title>", raw, re.S | re.I)
+    desc = (
+        re.search(r'<meta[^>]+name=["\']description["\'][^>]+content=["\'](.*?)["\']', raw, re.S | re.I)
+        or re.search(r'<meta[^>]+content=["\'](.*?)["\'][^>]+name=["\']description["\']', raw, re.S | re.I)
+    )
+    return (clean(title.group(1)) if title else "", clean(desc.group(1)) if desc else "")
+
+
 def probe(repo):
+    """Живий, якщо відкривається корінь АБО хоч одна реально опублікована html-сторінка."""
     name = repo["name"]
+    pages = repo_pages(repo)
     urls = [u for u in [repo.get("homepage")] if u] + [f"{BASE}/{name}/"]
     last = None
     for u in urls:
         try:
             code, final, raw = fetch(u)
-            title = re.search(r"<title[^>]*>(.*?)</title>", raw, re.S | re.I)
-            desc = (
-                re.search(r'<meta[^>]+name=["\']description["\'][^>]+content=["\'](.*?)["\']', raw, re.S | re.I)
-                or re.search(r'<meta[^>]+content=["\'](.*?)["\'][^>]+name=["\']description["\']', raw, re.S | re.I)
-            )
-            clean = lambda s: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", s)).strip() if s else ""
-            return {
+            title, meta = _meta(raw)
+            info = {
                 "name": name, "url": final, "status": code,
-                "title": clean(title.group(1)) if title else "",
-                "meta": clean(desc.group(1)) if desc else "",
+                "title": title, "meta": meta,
                 "repo_desc": repo.get("description") or "",
                 "updated": (repo.get("updated_at") or "")[:10],
-                "pages": repo_pages(repo),
+                "pages": pages,
             }
+            if code == 200:
+                return info
+            last = info
         except Exception as e:
             last = {"name": name, "url": u, "status": 0, "err": type(e).__name__,
-                    "title": "", "meta": "", "repo_desc": repo.get("description") or "",
-                    "updated": (repo.get("updated_at") or "")[:10], "pages": []}
+                    "title": "", "meta": "",
+                    "repo_desc": repo.get("description") or "",
+                    "updated": (repo.get("updated_at") or "")[:10], "pages": pages}
+    # корінь 404, але Pages віддає окремі сторінки (напр. braves-v4 без index.html)
+    for pg in pages[:3]:
+        try:
+            code, final, raw = fetch(pg["url"])
+            if code == 200:
+                title, meta = _meta(raw)
+                return {"name": name, "url": final, "status": 200,
+                        "title": title, "meta": meta,
+                        "repo_desc": repo.get("description") or "",
+                        "updated": (repo.get("updated_at") or "")[:10],
+                        "pages": pages}
+        except Exception:
+            continue
     return last
 
 

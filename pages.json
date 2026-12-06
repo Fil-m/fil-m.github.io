@@ -52,6 +52,29 @@
    ]
   },
   {
+   "name": "braves-v4",
+   "url": "https://fil-m.github.io/braves-v4/test-ua.html",
+   "status": 200,
+   "title": "Discover · Infinity Braves — Широкий скринінг нейровідмінності",
+   "meta": "",
+   "repo_desc": "Infinity Braves v4 — screening, advice, partners (EN/UK/DE)",
+   "updated": "2026-11-27",
+   "pages": [
+    {
+     "path": "test-ua.html",
+     "short": "test-ua.html",
+     "url": "https://fil-m.github.io/braves-v4/test-ua.html",
+     "date": "2026-11-27"
+    },
+    {
+     "path": "test-de-en.html",
+     "short": "test-de-en.html",
+     "url": "https://fil-m.github.io/braves-v4/test-de-en.html",
+     "date": "2026-11-27"
+    }
+   ]
+  },
+  {
    "name": "pixel-flow",
    "url": "https://fil-m.github.io/pixel-flow/",
    "status": 200,
@@ -738,12 +761,6 @@
    "desc": "Без опису",
    "updated": "2026-06-10",
    "lang": "Jupyter Notebook"
-  },
-  {
-   "name": "braves-v4",
-   "desc": "Infinity Braves v4 — screening, advice, partners (EN/UK/DE)",
-   "updated": "2026-11-27",
-   "lang": "HTML"
   },
   {
    "name": "cdn-lag-test",
