@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T23:50:08+00:00",
+ "generated_at": "2026-12-09T08:05:32+00:00",
  "live": [
   {
    "name": "praefix-trainer",
@@ -54,24 +54,24 @@
   },
   {
    "name": "braves-v4",
-   "url": "https://fil-m.github.io/braves-v4/test-ua.html",
+   "url": "https://fil-m.github.io/braves-v4/test-de-en.html",
    "status": 200,
-   "title": "Discover · Infinity Braves — Широкий скринінг нейровідмінності",
+   "title": "Infinity Braves — Broad Screening (DE/EN)",
    "meta": "",
    "repo_desc": "Infinity Braves v4 — screening, advice, partners (EN/UK/DE)",
    "updated": "2026-11-27",
    "pages": [
     {
-     "path": "test-ua.html",
-     "short": "test-ua.html",
-     "url": "https://fil-m.github.io/braves-v4/test-ua.html",
-     "date": "2026-11-27"
-    },
-    {
      "path": "test-de-en.html",
      "short": "test-de-en.html",
      "url": "https://fil-m.github.io/braves-v4/test-de-en.html",
      "date": "2026-11-27"
+    },
+    {
+     "path": "test-ua.html",
+     "short": "test-ua.html",
+     "url": "https://fil-m.github.io/braves-v4/test-ua.html",
+     "date": ""
     }
    ]
   },
