@@ -1,6 +1,46 @@
 {
- "generated_at": "2026-12-11T04:32:14+00:00",
+ "generated_at": "2026-12-11T21:23:37+00:00",
  "live": [
+  {
+   "name": "braves-v4",
+   "url": "https://fil-m.github.io/braves-v4/",
+   "status": 200,
+   "title": "Infinity Braves - Screening",
+   "meta": "Kostenloses anonymes Screening in drei Sprachen: ADHS (ASRS-v1.1 Teil A), Autismus (AQ-10), Angst (GAD-7), Trauma (PC-PTSD-5).",
+   "repo_desc": "Kostenloses anonymes Screening in drei Sprachen (DE/EN/UK): ASRS-v1.1 Part A, AQ-10, GAD-7, PC-PTSD-5 - 29 Fragen, keine Diagnose",
+   "updated": "2026-12-11",
+   "pages": [
+    {
+     "path": "index.html",
+     "short": "index.html",
+     "url": "https://fil-m.github.io/braves-v4/",
+     "date": "2026-12-11"
+    },
+    {
+     "path": "impressum.html",
+     "short": "impressum.html",
+     "url": "https://fil-m.github.io/braves-v4/impressum.html",
+     "date": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "name": "--braves",
+   "url": "https://fil-m.github.io/--braves/",
+   "status": 200,
+   "title": "Infinity Braves - Screening",
+   "meta": "",
+   "repo_desc": "Infinity Braves — Support group for neurodivergent adults / Gruppe für neurodivergente Erwachsene / Група підтримки нейровідмінних дорослих",
+   "updated": "2026-12-11",
+   "pages": [
+    {
+     "path": "index.html",
+     "short": "index.html",
+     "url": "https://fil-m.github.io/--braves/",
+     "date": "2026-12-11"
+    }
+   ]
+  },
   {
    "name": "praefix-trainer",
    "url": "https://fil-m.github.io/praefix-trainer/",
@@ -49,29 +89,6 @@
      "short": "index.html",
      "url": "https://fil-m.github.io/episode-guides/",
      "date": "2026-12-04"
-    }
-   ]
-  },
-  {
-   "name": "braves-v4",
-   "url": "https://fil-m.github.io/braves-v4/test-ua.html",
-   "status": 200,
-   "title": "Discover · Infinity Braves — Широкий скринінг нейровідмінності",
-   "meta": "",
-   "repo_desc": "Infinity Braves v4 — screening, advice, partners (EN/UK/DE)",
-   "updated": "2026-11-27",
-   "pages": [
-    {
-     "path": "test-ua.html",
-     "short": "test-ua.html",
-     "url": "https://fil-m.github.io/braves-v4/test-ua.html",
-     "date": "2026-11-27"
-    },
-    {
-     "path": "test-de-en.html",
-     "short": "test-de-en.html",
-     "url": "https://fil-m.github.io/braves-v4/test-de-en.html",
-     "date": "2026-11-27"
     }
    ]
   },
@@ -527,53 +544,6 @@
      "short": "stina-3d/index.html",
      "url": "https://fil-m.github.io/diya-do-mriyi/stina-3d/",
      "date": "2026-07-03"
-    }
-   ]
-  },
-  {
-   "name": "--braves",
-   "url": "https://fil-m.github.io/--braves/",
-   "status": 200,
-   "title": "Infinity Braves — Скринінг / Screening",
-   "meta": "",
-   "repo_desc": "Infinity Braves — Support group for neurodivergent adults / Gruppe für neurodivergente Erwachsene / Група підтримки нейровідмінних дорослих",
-   "updated": "2026-07-03",
-   "pages": [
-    {
-     "path": "discover_ua.html",
-     "short": "discover_ua.html",
-     "url": "https://fil-m.github.io/--braves/discover_ua.html",
-     "date": "2026-07-03"
-    },
-    {
-     "path": "discover_ua_v3.html",
-     "short": "discover_ua_v3.html",
-     "url": "https://fil-m.github.io/--braves/discover_ua_v3.html",
-     "date": "2026-03-06"
-    },
-    {
-     "path": "discover_v3.html",
-     "short": "discover_v3.html",
-     "url": "https://fil-m.github.io/--braves/discover_v3.html",
-     "date": "2026-03-04"
-    },
-    {
-     "path": "discover_de_en.html",
-     "short": "discover_de_en.html",
-     "url": "https://fil-m.github.io/--braves/discover_de_en.html",
-     "date": "2026-02-21"
-    },
-    {
-     "path": "discover.html",
-     "short": "discover.html",
-     "url": "https://fil-m.github.io/--braves/discover.html",
-     "date": "2026-02-21"
-    },
-    {
-     "path": "index.html",
-     "short": "index.html",
-     "url": "https://fil-m.github.io/--braves/",
-     "date": "2026-02-20"
     }
    ]
   },
