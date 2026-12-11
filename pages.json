@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T11:23:04+00:00",
+ "generated_at": "2026-12-11T04:32:14+00:00",
  "live": [
   {
    "name": "praefix-trainer",
@@ -43,7 +43,14 @@
    "meta": "",
    "repo_desc": "Episode guides pack for TikTok: cards + captions",
    "updated": "2026-11-28",
-   "pages": []
+   "pages": [
+    {
+     "path": "index.html",
+     "short": "index.html",
+     "url": "https://fil-m.github.io/episode-guides/",
+     "date": "2026-12-04"
+    }
+   ]
   },
   {
    "name": "braves-v4",
