@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T14:30:10+00:00",
+ "generated_at": "2026-12-17T19:12:34+00:00",
  "live": [
   {
    "name": "braves-v4",
@@ -780,6 +780,12 @@
    "desc": "Без опису",
    "updated": "2026-04-18",
    "lang": "HTML"
+  },
+  {
+   "name": "punto-ua",
+   "desc": "Punto UA: власний аналог Punto Switcher для Windows (EN/DE/RU/UK), ctypes only, без мережі й телеметрії",
+   "updated": "2026-12-17",
+   "lang": "Python"
   },
   {
    "name": "ref",
