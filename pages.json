@@ -1,6 +1,23 @@
 {
- "generated_at": "2026-12-26T09:48:06+00:00",
+ "generated_at": "2026-12-26T15:38:53+00:00",
  "live": [
+  {
+   "name": "chess",
+   "url": "https://fil-m.github.io/chess/",
+   "status": 200,
+   "title": "Шахи онлайн",
+   "meta": "",
+   "repo_desc": "Шахи онлайн: гра для двох за кодом кімнати",
+   "updated": "2026-12-26",
+   "pages": [
+    {
+     "path": "index.html",
+     "short": "index.html",
+     "url": "https://fil-m.github.io/chess/",
+     "date": "2026-12-26"
+    }
+   ]
+  },
   {
    "name": "braves-v4",
    "url": "https://fil-m.github.io/braves-v4/",
