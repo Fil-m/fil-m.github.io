@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T10:00:38+00:00",
+ "generated_at": "2026-12-30T17:28:13+00:00",
  "live": [
   {
    "name": "checkers",
@@ -814,6 +814,12 @@
    "desc": "Без опису",
    "updated": "2026-04-18",
    "lang": "HTML"
+  },
+  {
+   "name": "park-adventures",
+   "desc": "Паркові пригоди — QR-гра в парку (Django + Vue), окремий проєкт з EME",
+   "updated": "2026-12-30",
+   "lang": "JavaScript"
   },
   {
    "name": "punto-ua",
