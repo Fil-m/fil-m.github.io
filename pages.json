@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:43:50+00:00",
+ "generated_at": "2026-12-31T18:13:29+00:00",
  "live": [
   {
    "name": "checkers",
@@ -238,8 +238,8 @@
    "name": "animation-trial",
    "url": "https://fil-m.github.io/animation-trial/",
    "status": 200,
-   "title": "Створіть мультфільм разом із дитиною — Animation Mentors",
-   "meta": "За 60–90 хвилин дитина разом із батьками придумає історію, створить героїв, зніме її кадр за кадром — і підете додому з власним фільмом. Онлайн. Перше заняття — безкоштовно.",
+   "title": "Пробне онлайн-заняття: створіть мультфільм разом із дитиною — Animation Mentors",
+   "meta": "Пробне онлайн-заняття: за 60–90 хвилин дитина разом із батьками придумає історію, створить героїв і зніме її кадр за кадром — на виході власний мультфільм. Безкоштовно.",
    "repo_desc": "",
    "updated": "2026-08-16",
    "pages": [
@@ -247,7 +247,7 @@
      "path": "index.html",
      "short": "index.html",
      "url": "https://fil-m.github.io/animation-trial/",
-     "date": "2026-08-16"
+     "date": "2026-12-31"
     }
    ]
   },
@@ -329,8 +329,8 @@
    "name": "animation-workshop",
    "url": "https://fil-m.github.io/animation-workshop/",
    "status": 200,
-   "title": "Анімаційна майстерня для батьків і дітей | Karlsruhe",
-   "meta": "Безкоштовна анімаційна майстерня stop-motion для батьків і дітей 6–12 років у Karlsruhe. 2 суботи на місяць у кав",
+   "title": "Анімація з дитиною — безкоштовна майстерня в кафе | Karlsruhe",
+   "meta": "Безкоштовна майстерня «Анімація з дитиною»: stop-motion для батьків і дітей 6–12 років у Karlsruhe. 2 суботи на місяць у кав",
    "repo_desc": "🎬 Безкоштовна анімаційна майстерня stop-motion для батьків і дітей у Karlsruhe. 2 суботи на місяць у кав'ярні Ja, genau!",
    "updated": "2026-07-28",
    "pages": [
@@ -338,13 +338,13 @@
      "path": "index.html",
      "short": "index.html",
      "url": "https://fil-m.github.io/animation-workshop/",
-     "date": "2026-07-28"
+     "date": "2026-12-31"
     },
     {
      "path": "de.html",
      "short": "de.html",
      "url": "https://fil-m.github.io/animation-workshop/de.html",
-     "date": "2026-07-28"
+     "date": "2026-12-31"
     },
     {
      "path": "poster.html",
