@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T00:57:41+00:00",
+ "generated_at": "2027-01-02T07:24:49+00:00",
  "live": [
   {
    "name": "checkers",
@@ -45,16 +45,16 @@
    "updated": "2026-12-11",
    "pages": [
     {
-     "path": "index.html",
-     "short": "index.html",
-     "url": "https://fil-m.github.io/braves-v4/",
-     "date": "2026-12-11"
-    },
-    {
      "path": "impressum.html",
      "short": "impressum.html",
      "url": "https://fil-m.github.io/braves-v4/impressum.html",
      "date": "2026-12-11"
+    },
+    {
+     "path": "index.html",
+     "short": "index.html",
+     "url": "https://fil-m.github.io/braves-v4/",
+     "date": ""
     }
    ]
   },
